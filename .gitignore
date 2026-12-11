@@ -1,0 +1,21 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Student face images and datasets
+data/
+
+# Generated face recognition models
+models/
+
+# Private attendance records
+attendance.csv
+attendance.db
+*.sqlite3
+
+# Temporary files
+trash/
+.DS_Store
+.env
+.idea/
